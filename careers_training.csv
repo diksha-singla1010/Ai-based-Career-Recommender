@@ -1,0 +1,1001 @@
+id,skills,interests,education,career,match_score
+1,"java,spring,sql","web development","Bachelor","Software Engineer",86.4
+2,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.5
+3,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",89.7
+4,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",79.1
+5,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.8
+6,"rust","systems programming","Bachelor","Rust Developer",81.5
+7,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",92.4
+8,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.7
+9,"node,express","nodejs apis","Bachelor","Node.js Developer",82.9
+10,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.0
+11,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",83.4
+12,"python,pandas,sql","data science","Master","Data Scientist",84.3
+13,"python,pandas,sql","data science","Master","Data Scientist",84.3
+14,"solidity,ethereum","blockchain","Master","Blockchain Developer",80.9
+15,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",78.9
+16,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.9
+17,"react,nextjs","modern web","Bachelor","React Developer",88.3
+18,"flutter,dart","cross platform","Bachelor","Flutter Developer",85.8
+19,"swift,ios","ios development","Bachelor","iOS Developer",85.1
+20,"python,pandas,sql","data science","Master","Data Scientist",86.0
+21,"swift,ios","ios development","Bachelor","iOS Developer",87.5
+22,"java,spring,sql","web development","Bachelor","Software Engineer",86.4
+23,"go,golang","high performance","Bachelor","Golang Developer",85.0
+24,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.7
+25,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.0
+26,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.8
+27,"swift,ios","ios development","Bachelor","iOS Developer",86.0
+28,"react,nextjs","modern web","Bachelor","React Developer",88.1
+29,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",82.3
+30,"go,golang","high performance","Bachelor","Golang Developer",83.9
+31,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.2
+32,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.3
+33,"go,golang","high performance","Bachelor","Golang Developer",88.0
+34,"go,golang","high performance","Bachelor","Golang Developer",87.1
+35,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",80.7
+36,"node,express","nodejs apis","Bachelor","Node.js Developer",84.6
+37,"java,spring,sql","web development","Bachelor","Software Engineer",83.5
+38,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",82.5
+39,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.4
+40,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",80.1
+41,"java,spring,sql","web development","Bachelor","Software Engineer",87.3
+42,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",82.9
+43,"java,spring,sql","web development","Bachelor","Software Engineer",87.9
+44,"react,nextjs","modern web","Bachelor","React Developer",87.0
+45,"python,pandas,sql","data science","Master","Data Scientist",82.2
+46,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.4
+47,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",83.7
+48,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",83.6
+49,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",90.3
+50,"solidity,ethereum","blockchain","Master","Blockchain Developer",78.7
+51,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",82.0
+52,"node,express","nodejs apis","Bachelor","Node.js Developer",85.8
+53,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",90.9
+54,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.4
+55,"go,golang","high performance","Bachelor","Golang Developer",86.1
+56,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.5
+57,"node,express","nodejs apis","Bachelor","Node.js Developer",81.7
+58,"java,spring,sql","web development","Bachelor","Software Engineer",86.2
+59,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.7
+60,"node,express","nodejs apis","Bachelor","Node.js Developer",82.8
+61,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.3
+62,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",85.1
+63,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",88.2
+64,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.1
+65,"rust","systems programming","Bachelor","Rust Developer",81.6
+66,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",82.9
+67,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",88.6
+68,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.0
+69,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",83.4
+70,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.6
+71,"kotlin,android","android development","Bachelor","Android Developer",82.6
+72,"swift,ios","ios development","Bachelor","iOS Developer",86.9
+73,"python,pandas,sql","data science","Master","Data Scientist",83.9
+74,"swift,ios","ios development","Bachelor","iOS Developer",88.4
+75,"php,laravel","web development","Bachelor","PHP Developer",78.5
+76,"java,spring,sql","web development","Bachelor","Software Engineer",85.4
+77,"rust","systems programming","Bachelor","Rust Developer",83.3
+78,"kotlin,android","android development","Bachelor","Android Developer",85.6
+79,"solidity,ethereum","blockchain","Master","Blockchain Developer",81.5
+80,"swift,ios","ios development","Bachelor","iOS Developer",87.9
+81,"java,spring,sql","web development","Bachelor","Software Engineer",87.8
+82,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",82.7
+83,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",84.2
+84,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",80.6
+85,"sql,excel,python","data analysis","Bachelor","Data Analyst",76.6
+86,"rust","systems programming","Bachelor","Rust Developer",80.9
+87,"go,golang","high performance","Bachelor","Golang Developer",84.3
+88,"php,laravel","web development","Bachelor","PHP Developer",76.0
+89,"react,nextjs","modern web","Bachelor","React Developer",87.2
+90,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.1
+91,"python,pandas,sql","data science","Master","Data Scientist",83.0
+92,"rust","systems programming","Bachelor","Rust Developer",84.7
+93,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",81.5
+94,"java,spring,sql","web development","Bachelor","Software Engineer",87.5
+95,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",89.8
+96,"java,spring,sql","web development","Bachelor","Software Engineer",83.2
+97,"solidity,ethereum","blockchain","Master","Blockchain Developer",83.0
+98,"java,spring,sql","web development","Bachelor","Software Engineer",87.5
+99,"node,express","nodejs apis","Bachelor","Node.js Developer",86.5
+100,"java,spring,sql","web development","Bachelor","Software Engineer",87.6
+101,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.5
+102,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.3
+103,"rust","systems programming","Bachelor","Rust Developer",81.4
+104,"solidity,ethereum","blockchain","Master","Blockchain Developer",81.8
+105,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",88.8
+106,"python,pandas,sql","data science","Master","Data Scientist",82.0
+107,"rust","systems programming","Bachelor","Rust Developer",80.2
+108,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",82.7
+109,"kotlin,android","android development","Bachelor","Android Developer",86.0
+110,"node,express","nodejs apis","Bachelor","Node.js Developer",82.9
+111,"go,golang","high performance","Bachelor","Golang Developer",85.4
+112,"java,spring,sql","web development","Bachelor","Software Engineer",85.1
+113,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",84.0
+114,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.0
+115,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",82.9
+116,"java,spring,sql","web development","Bachelor","Software Engineer",85.5
+117,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",81.4
+118,"python,pandas,sql","data science","Master","Data Scientist",83.8
+119,"kotlin,android","android development","Bachelor","Android Developer",86.5
+120,"php,laravel","web development","Bachelor","PHP Developer",77.1
+121,"go,golang","high performance","Bachelor","Golang Developer",87.0
+122,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",90.6
+123,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.7
+124,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",90.9
+125,"flutter,dart","cross platform","Bachelor","Flutter Developer",82.3
+126,"node,express","nodejs apis","Bachelor","Node.js Developer",84.4
+127,"java,spring,sql","web development","Bachelor","Software Engineer",87.6
+128,"java,spring,sql","web development","Bachelor","Software Engineer",85.5
+129,"react,nextjs","modern web","Bachelor","React Developer",86.8
+130,"react,nextjs","modern web","Bachelor","React Developer",88.0
+131,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.3
+132,"kotlin,android","android development","Bachelor","Android Developer",87.0
+133,"react,nextjs","modern web","Bachelor","React Developer",84.0
+134,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",91.7
+135,"flutter,dart","cross platform","Bachelor","Flutter Developer",85.8
+136,"solidity,ethereum","blockchain","Master","Blockchain Developer",81.3
+137,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",91.8
+138,"swift,ios","ios development","Bachelor","iOS Developer",85.4
+139,"go,golang","high performance","Bachelor","Golang Developer",86.7
+140,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.6
+141,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",89.2
+142,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",83.9
+143,"go,golang","high performance","Bachelor","Golang Developer",85.2
+144,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",82.4
+145,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",88.4
+146,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",91.7
+147,"kotlin,android","android development","Bachelor","Android Developer",84.4
+148,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.3
+149,"kotlin,android","android development","Bachelor","Android Developer",86.4
+150,"php,laravel","web development","Bachelor","PHP Developer",75.6
+151,"python,pandas,sql","data science","Master","Data Scientist",84.0
+152,"swift,ios","ios development","Bachelor","iOS Developer",85.2
+153,"rust","systems programming","Bachelor","Rust Developer",84.4
+154,"kotlin,android","android development","Bachelor","Android Developer",82.9
+155,"kotlin,android","android development","Bachelor","Android Developer",87.1
+156,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.5
+157,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",88.4
+158,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",82.5
+159,"python,pandas,sql","data science","Master","Data Scientist",83.6
+160,"php,laravel","web development","Bachelor","PHP Developer",80.2
+161,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.0
+162,"react,nextjs","modern web","Bachelor","React Developer",84.9
+163,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.8
+164,"swift,ios","ios development","Bachelor","iOS Developer",88.1
+165,"rust","systems programming","Bachelor","Rust Developer",81.8
+166,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",82.8
+167,"sql,excel,python","data analysis","Bachelor","Data Analyst",81.2
+168,"react,nextjs","modern web","Bachelor","React Developer",86.8
+169,"solidity,ethereum","blockchain","Master","Blockchain Developer",81.2
+170,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.0
+171,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",83.5
+172,"java,spring,sql","web development","Bachelor","Software Engineer",87.3
+173,"react,nextjs","modern web","Bachelor","React Developer",88.1
+174,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",89.4
+175,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",88.0
+176,"react,nextjs","modern web","Bachelor","React Developer",85.4
+177,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.2
+178,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",90.5
+179,"rust","systems programming","Bachelor","Rust Developer",83.5
+180,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",82.4
+181,"rust","systems programming","Bachelor","Rust Developer",81.9
+182,"go,golang","high performance","Bachelor","Golang Developer",85.4
+183,"go,golang","high performance","Bachelor","Golang Developer",83.7
+184,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",89.0
+185,"rust","systems programming","Bachelor","Rust Developer",80.4
+186,"react,nextjs","modern web","Bachelor","React Developer",87.4
+187,"python,pandas,sql","data science","Master","Data Scientist",84.2
+188,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.5
+189,"java,spring,sql","web development","Bachelor","Software Engineer",84.2
+190,"python,pandas,sql","data science","Master","Data Scientist",81.7
+191,"rust","systems programming","Bachelor","Rust Developer",80.5
+192,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.6
+193,"python,pandas,sql","data science","Master","Data Scientist",86.1
+194,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",83.0
+195,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",85.7
+196,"go,golang","high performance","Bachelor","Golang Developer",88.4
+197,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.9
+198,"php,laravel","web development","Bachelor","PHP Developer",77.9
+199,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.6
+200,"java,spring,sql","web development","Bachelor","Software Engineer",86.6
+201,"react,nextjs","modern web","Bachelor","React Developer",84.1
+202,"solidity,ethereum","blockchain","Master","Blockchain Developer",78.9
+203,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.7
+204,"sql,excel,python","data analysis","Bachelor","Data Analyst",76.8
+205,"rust","systems programming","Bachelor","Rust Developer",80.7
+206,"go,golang","high performance","Bachelor","Golang Developer",87.2
+207,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.1
+208,"python,pandas,sql","data science","Master","Data Scientist",85.8
+209,"java,spring,sql","web development","Bachelor","Software Engineer",87.0
+210,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.8
+211,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",82.3
+212,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",78.8
+213,"sql,excel,python","data analysis","Bachelor","Data Analyst",79.7
+214,"java,spring,sql","web development","Bachelor","Software Engineer",86.6
+215,"php,laravel","web development","Bachelor","PHP Developer",78.2
+216,"php,laravel","web development","Bachelor","PHP Developer",78.3
+217,"go,golang","high performance","Bachelor","Golang Developer",83.8
+218,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.4
+219,"kotlin,android","android development","Bachelor","Android Developer",85.1
+220,"solidity,ethereum","blockchain","Master","Blockchain Developer",81.5
+221,"react,nextjs","modern web","Bachelor","React Developer",86.7
+222,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.5
+223,"swift,ios","ios development","Bachelor","iOS Developer",88.4
+224,"go,golang","high performance","Bachelor","Golang Developer",87.1
+225,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.7
+226,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",85.8
+227,"go,golang","high performance","Bachelor","Golang Developer",84.1
+228,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.3
+229,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",80.5
+230,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",82.2
+231,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",81.3
+232,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.4
+233,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.3
+234,"solidity,ethereum","blockchain","Master","Blockchain Developer",78.7
+235,"swift,ios","ios development","Bachelor","iOS Developer",85.8
+236,"python,pandas,sql","data science","Master","Data Scientist",86.0
+237,"python,pandas,sql","data science","Master","Data Scientist",84.9
+238,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",92.1
+239,"python,pandas,sql","data science","Master","Data Scientist",83.5
+240,"python,pandas,sql","data science","Master","Data Scientist",84.0
+241,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",82.4
+242,"solidity,ethereum","blockchain","Master","Blockchain Developer",83.0
+243,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.4
+244,"go,golang","high performance","Bachelor","Golang Developer",85.1
+245,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.6
+246,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",82.1
+247,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.3
+248,"kotlin,android","android development","Bachelor","Android Developer",84.4
+249,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.6
+250,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.0
+251,"sql,excel,python","data analysis","Bachelor","Data Analyst",78.8
+252,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.2
+253,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",85.3
+254,"go,golang","high performance","Bachelor","Golang Developer",86.3
+255,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.9
+256,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",79.2
+257,"php,laravel","web development","Bachelor","PHP Developer",79.9
+258,"java,spring,sql","web development","Bachelor","Software Engineer",84.9
+259,"node,express","nodejs apis","Bachelor","Node.js Developer",85.3
+260,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",83.2
+261,"flutter,dart","cross platform","Bachelor","Flutter Developer",86.0
+262,"react,nextjs","modern web","Bachelor","React Developer",84.7
+263,"solidity,ethereum","blockchain","Master","Blockchain Developer",81.7
+264,"swift,ios","ios development","Bachelor","iOS Developer",88.2
+265,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",84.4
+266,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",87.4
+267,"node,express","nodejs apis","Bachelor","Node.js Developer",85.3
+268,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",87.3
+269,"solidity,ethereum","blockchain","Master","Blockchain Developer",83.1
+270,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",92.1
+271,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",91.0
+272,"solidity,ethereum","blockchain","Master","Blockchain Developer",80.1
+273,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.1
+274,"sql,excel,python","data analysis","Bachelor","Data Analyst",81.1
+275,"solidity,ethereum","blockchain","Master","Blockchain Developer",81.8
+276,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.3
+277,"php,laravel","web development","Bachelor","PHP Developer",76.2
+278,"java,spring,sql","web development","Bachelor","Software Engineer",86.1
+279,"flutter,dart","cross platform","Bachelor","Flutter Developer",82.7
+280,"kotlin,android","android development","Bachelor","Android Developer",85.4
+281,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.1
+282,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",83.4
+283,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",79.8
+284,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",81.7
+285,"swift,ios","ios development","Bachelor","iOS Developer",83.6
+286,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",83.3
+287,"rust","systems programming","Bachelor","Rust Developer",84.0
+288,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.5
+289,"flutter,dart","cross platform","Bachelor","Flutter Developer",86.3
+290,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.1
+291,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.6
+292,"python,pandas,sql","data science","Master","Data Scientist",85.3
+293,"java,spring,sql","web development","Bachelor","Software Engineer",84.4
+294,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",79.7
+295,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.4
+296,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",87.6
+297,"rust","systems programming","Bachelor","Rust Developer",81.8
+298,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",79.9
+299,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",84.5
+300,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.0
+301,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",86.6
+302,"php,laravel","web development","Bachelor","PHP Developer",77.2
+303,"python,pandas,sql","data science","Master","Data Scientist",83.4
+304,"rust","systems programming","Bachelor","Rust Developer",82.7
+305,"node,express","nodejs apis","Bachelor","Node.js Developer",84.9
+306,"sql,excel,python","data analysis","Bachelor","Data Analyst",78.2
+307,"kotlin,android","android development","Bachelor","Android Developer",84.5
+308,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",86.3
+309,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",84.7
+310,"node,express","nodejs apis","Bachelor","Node.js Developer",85.1
+311,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",79.9
+312,"php,laravel","web development","Bachelor","PHP Developer",75.7
+313,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",85.4
+314,"swift,ios","ios development","Bachelor","iOS Developer",85.4
+315,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.9
+316,"python,pandas,sql","data science","Master","Data Scientist",84.6
+317,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.4
+318,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",83.7
+319,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.2
+320,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.4
+321,"go,golang","high performance","Bachelor","Golang Developer",83.6
+322,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",79.3
+323,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",91.9
+324,"python,pandas,sql","data science","Master","Data Scientist",83.1
+325,"node,express","nodejs apis","Bachelor","Node.js Developer",86.0
+326,"swift,ios","ios development","Bachelor","iOS Developer",87.6
+327,"sql,excel,python","data analysis","Bachelor","Data Analyst",76.6
+328,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",85.5
+329,"flutter,dart","cross platform","Bachelor","Flutter Developer",82.8
+330,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",80.7
+331,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",81.7
+332,"sql,excel,python","data analysis","Bachelor","Data Analyst",79.7
+333,"solidity,ethereum","blockchain","Master","Blockchain Developer",79.8
+334,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",88.5
+335,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.7
+336,"sql,excel,python","data analysis","Bachelor","Data Analyst",76.6
+337,"solidity,ethereum","blockchain","Master","Blockchain Developer",81.6
+338,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",82.7
+339,"php,laravel","web development","Bachelor","PHP Developer",78.9
+340,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.2
+341,"rust","systems programming","Bachelor","Rust Developer",82.2
+342,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",82.4
+343,"go,golang","high performance","Bachelor","Golang Developer",87.9
+344,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.2
+345,"swift,ios","ios development","Bachelor","iOS Developer",86.7
+346,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.5
+347,"java,spring,sql","web development","Bachelor","Software Engineer",84.6
+348,"flutter,dart","cross platform","Bachelor","Flutter Developer",82.6
+349,"react,nextjs","modern web","Bachelor","React Developer",85.6
+350,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.1
+351,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.9
+352,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.2
+353,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",83.8
+354,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",87.9
+355,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.0
+356,"kotlin,android","android development","Bachelor","Android Developer",84.6
+357,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.1
+358,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",91.3
+359,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",91.5
+360,"kotlin,android","android development","Bachelor","Android Developer",82.7
+361,"solidity,ethereum","blockchain","Master","Blockchain Developer",78.1
+362,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.1
+363,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",91.4
+364,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.8
+365,"solidity,ethereum","blockchain","Master","Blockchain Developer",80.8
+366,"java,spring,sql","web development","Bachelor","Software Engineer",87.4
+367,"java,spring,sql","web development","Bachelor","Software Engineer",87.2
+368,"java,spring,sql","web development","Bachelor","Software Engineer",84.0
+369,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.5
+370,"node,express","nodejs apis","Bachelor","Node.js Developer",84.4
+371,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",83.1
+372,"python,pandas,sql","data science","Master","Data Scientist",83.0
+373,"php,laravel","web development","Bachelor","PHP Developer",75.9
+374,"react,nextjs","modern web","Bachelor","React Developer",86.5
+375,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",80.8
+376,"rust","systems programming","Bachelor","Rust Developer",81.2
+377,"swift,ios","ios development","Bachelor","iOS Developer",83.6
+378,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",92.3
+379,"kotlin,android","android development","Bachelor","Android Developer",85.1
+380,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",80.0
+381,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.3
+382,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.7
+383,"flutter,dart","cross platform","Bachelor","Flutter Developer",85.7
+384,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.3
+385,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.3
+386,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.9
+387,"rust","systems programming","Bachelor","Rust Developer",80.7
+388,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",89.8
+389,"java,spring,sql","web development","Bachelor","Software Engineer",84.3
+390,"php,laravel","web development","Bachelor","PHP Developer",78.1
+391,"react,nextjs","modern web","Bachelor","React Developer",85.7
+392,"java,spring,sql","web development","Bachelor","Software Engineer",87.3
+393,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.0
+394,"rust","systems programming","Bachelor","Rust Developer",81.0
+395,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",83.8
+396,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",86.6
+397,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.1
+398,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.6
+399,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.2
+400,"node,express","nodejs apis","Bachelor","Node.js Developer",85.9
+401,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",81.5
+402,"java,spring,sql","web development","Bachelor","Software Engineer",83.4
+403,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.6
+404,"node,express","nodejs apis","Bachelor","Node.js Developer",82.1
+405,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",80.8
+406,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.1
+407,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",82.6
+408,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",83.7
+409,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.0
+410,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.8
+411,"python,pandas,sql","data science","Master","Data Scientist",82.0
+412,"react,nextjs","modern web","Bachelor","React Developer",88.8
+413,"flutter,dart","cross platform","Bachelor","Flutter Developer",85.8
+414,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",84.7
+415,"node,express","nodejs apis","Bachelor","Node.js Developer",84.2
+416,"go,golang","high performance","Bachelor","Golang Developer",84.2
+417,"node,express","nodejs apis","Bachelor","Node.js Developer",83.5
+418,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.6
+419,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",82.4
+420,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",82.3
+421,"sql,excel,python","data analysis","Bachelor","Data Analyst",79.7
+422,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.7
+423,"flutter,dart","cross platform","Bachelor","Flutter Developer",85.6
+424,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",80.1
+425,"sql,excel,python","data analysis","Bachelor","Data Analyst",79.8
+426,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",88.4
+427,"node,express","nodejs apis","Bachelor","Node.js Developer",86.0
+428,"java,spring,sql","web development","Bachelor","Software Engineer",87.8
+429,"php,laravel","web development","Bachelor","PHP Developer",75.7
+430,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.2
+431,"java,spring,sql","web development","Bachelor","Software Engineer",86.1
+432,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.0
+433,"node,express","nodejs apis","Bachelor","Node.js Developer",85.1
+434,"sql,excel,python","data analysis","Bachelor","Data Analyst",81.2
+435,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.4
+436,"kotlin,android","android development","Bachelor","Android Developer",86.3
+437,"java,spring,sql","web development","Bachelor","Software Engineer",86.9
+438,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",90.1
+439,"java,spring,sql","web development","Bachelor","Software Engineer",84.7
+440,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.2
+441,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.2
+442,"solidity,ethereum","blockchain","Master","Blockchain Developer",83.0
+443,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.8
+444,"java,spring,sql","web development","Bachelor","Software Engineer",85.5
+445,"kotlin,android","android development","Bachelor","Android Developer",85.7
+446,"node,express","nodejs apis","Bachelor","Node.js Developer",86.6
+447,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.3
+448,"solidity,ethereum","blockchain","Master","Blockchain Developer",80.5
+449,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.5
+450,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.4
+451,"go,golang","high performance","Bachelor","Golang Developer",85.6
+452,"python,pandas,sql","data science","Master","Data Scientist",85.1
+453,"rust","systems programming","Bachelor","Rust Developer",80.4
+454,"flutter,dart","cross platform","Bachelor","Flutter Developer",82.2
+455,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",83.4
+456,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.8
+457,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.3
+458,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",83.4
+459,"swift,ios","ios development","Bachelor","iOS Developer",84.2
+460,"swift,ios","ios development","Bachelor","iOS Developer",83.6
+461,"php,laravel","web development","Bachelor","PHP Developer",77.4
+462,"rust","systems programming","Bachelor","Rust Developer",79.9
+463,"php,laravel","web development","Bachelor","PHP Developer",77.0
+464,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.0
+465,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.8
+466,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",80.3
+467,"node,express","nodejs apis","Bachelor","Node.js Developer",85.4
+468,"rust","systems programming","Bachelor","Rust Developer",80.3
+469,"python,pandas,sql","data science","Master","Data Scientist",83.0
+470,"go,golang","high performance","Bachelor","Golang Developer",87.2
+471,"react,nextjs","modern web","Bachelor","React Developer",85.7
+472,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",90.0
+473,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",80.8
+474,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.0
+475,"react,nextjs","modern web","Bachelor","React Developer",88.1
+476,"solidity,ethereum","blockchain","Master","Blockchain Developer",79.5
+477,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",84.7
+478,"java,spring,sql","web development","Bachelor","Software Engineer",87.3
+479,"solidity,ethereum","blockchain","Master","Blockchain Developer",80.3
+480,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.5
+481,"sql,excel,python","data analysis","Bachelor","Data Analyst",79.9
+482,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",85.0
+483,"sql,excel,python","data analysis","Bachelor","Data Analyst",78.4
+484,"kotlin,android","android development","Bachelor","Android Developer",86.8
+485,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.1
+486,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",82.7
+487,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.2
+488,"go,golang","high performance","Bachelor","Golang Developer",84.3
+489,"kotlin,android","android development","Bachelor","Android Developer",82.5
+490,"swift,ios","ios development","Bachelor","iOS Developer",85.6
+491,"swift,ios","ios development","Bachelor","iOS Developer",84.1
+492,"flutter,dart","cross platform","Bachelor","Flutter Developer",85.4
+493,"java,spring,sql","web development","Bachelor","Software Engineer",84.2
+494,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",90.9
+495,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",86.0
+496,"python,pandas,sql","data science","Master","Data Scientist",82.6
+497,"swift,ios","ios development","Bachelor","iOS Developer",85.6
+498,"flutter,dart","cross platform","Bachelor","Flutter Developer",85.1
+499,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.2
+500,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",81.6
+501,"python,pandas,sql","data science","Master","Data Scientist",82.9
+502,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.4
+503,"java,spring,sql","web development","Bachelor","Software Engineer",83.6
+504,"python,pandas,sql","data science","Master","Data Scientist",84.5
+505,"rust","systems programming","Bachelor","Rust Developer",82.4
+506,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.3
+507,"sql,excel,python","data analysis","Bachelor","Data Analyst",79.5
+508,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",79.4
+509,"go,golang","high performance","Bachelor","Golang Developer",85.1
+510,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.3
+511,"python,pandas,sql","data science","Master","Data Scientist",82.9
+512,"rust","systems programming","Bachelor","Rust Developer",80.7
+513,"python,pandas,sql","data science","Master","Data Scientist",85.9
+514,"java,spring,sql","web development","Bachelor","Software Engineer",86.0
+515,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",85.7
+516,"node,express","nodejs apis","Bachelor","Node.js Developer",84.3
+517,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.6
+518,"react,nextjs","modern web","Bachelor","React Developer",84.3
+519,"sql,excel,python","data analysis","Bachelor","Data Analyst",81.2
+520,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.8
+521,"python,pandas,sql","data science","Master","Data Scientist",85.8
+522,"go,golang","high performance","Bachelor","Golang Developer",85.0
+523,"rust","systems programming","Bachelor","Rust Developer",84.5
+524,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.5
+525,"kotlin,android","android development","Bachelor","Android Developer",86.1
+526,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.6
+527,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.6
+528,"react,nextjs","modern web","Bachelor","React Developer",87.8
+529,"react,nextjs","modern web","Bachelor","React Developer",86.9
+530,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.7
+531,"php,laravel","web development","Bachelor","PHP Developer",77.9
+532,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.6
+533,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",88.1
+534,"swift,ios","ios development","Bachelor","iOS Developer",86.7
+535,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.5
+536,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",87.3
+537,"node,express","nodejs apis","Bachelor","Node.js Developer",85.2
+538,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.4
+539,"flutter,dart","cross platform","Bachelor","Flutter Developer",82.2
+540,"node,express","nodejs apis","Bachelor","Node.js Developer",84.5
+541,"php,laravel","web development","Bachelor","PHP Developer",75.5
+542,"node,express","nodejs apis","Bachelor","Node.js Developer",82.2
+543,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.8
+544,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",87.8
+545,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.6
+546,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.1
+547,"react,nextjs","modern web","Bachelor","React Developer",88.2
+548,"go,golang","high performance","Bachelor","Golang Developer",85.0
+549,"python,pandas,sql","data science","Master","Data Scientist",85.0
+550,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",83.1
+551,"flutter,dart","cross platform","Bachelor","Flutter Developer",81.5
+552,"php,laravel","web development","Bachelor","PHP Developer",76.3
+553,"react,nextjs","modern web","Bachelor","React Developer",84.7
+554,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",85.3
+555,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.8
+556,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.8
+557,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.1
+558,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.2
+559,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.8
+560,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",87.6
+561,"java,spring,sql","web development","Bachelor","Software Engineer",83.9
+562,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",83.5
+563,"go,golang","high performance","Bachelor","Golang Developer",88.3
+564,"node,express","nodejs apis","Bachelor","Node.js Developer",82.2
+565,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",80.8
+566,"node,express","nodejs apis","Bachelor","Node.js Developer",82.1
+567,"python,pandas,sql","data science","Master","Data Scientist",84.0
+568,"flutter,dart","cross platform","Bachelor","Flutter Developer",85.8
+569,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",88.1
+570,"rust","systems programming","Bachelor","Rust Developer",79.9
+571,"go,golang","high performance","Bachelor","Golang Developer",86.7
+572,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.0
+573,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.0
+574,"rust","systems programming","Bachelor","Rust Developer",82.2
+575,"swift,ios","ios development","Bachelor","iOS Developer",86.7
+576,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",83.6
+577,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",87.2
+578,"node,express","nodejs apis","Bachelor","Node.js Developer",86.3
+579,"solidity,ethereum","blockchain","Master","Blockchain Developer",80.2
+580,"rust","systems programming","Bachelor","Rust Developer",84.1
+581,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",80.6
+582,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.8
+583,"node,express","nodejs apis","Bachelor","Node.js Developer",86.0
+584,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.7
+585,"go,golang","high performance","Bachelor","Golang Developer",84.4
+586,"java,spring,sql","web development","Bachelor","Software Engineer",87.7
+587,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",83.5
+588,"kotlin,android","android development","Bachelor","Android Developer",84.9
+589,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",83.9
+590,"php,laravel","web development","Bachelor","PHP Developer",77.1
+591,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",84.1
+592,"java,spring,sql","web development","Bachelor","Software Engineer",87.8
+593,"php,laravel","web development","Bachelor","PHP Developer",75.8
+594,"solidity,ethereum","blockchain","Master","Blockchain Developer",79.6
+595,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",91.2
+596,"node,express","nodejs apis","Bachelor","Node.js Developer",82.0
+597,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.2
+598,"kotlin,android","android development","Bachelor","Android Developer",84.6
+599,"php,laravel","web development","Bachelor","PHP Developer",79.3
+600,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.2
+601,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",82.3
+602,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",83.8
+603,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.9
+604,"node,express","nodejs apis","Bachelor","Node.js Developer",86.3
+605,"flutter,dart","cross platform","Bachelor","Flutter Developer",82.0
+606,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.6
+607,"swift,ios","ios development","Bachelor","iOS Developer",87.4
+608,"rust","systems programming","Bachelor","Rust Developer",82.2
+609,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.9
+610,"rust","systems programming","Bachelor","Rust Developer",83.5
+611,"python,pandas,sql","data science","Master","Data Scientist",85.1
+612,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",86.7
+613,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.5
+614,"node,express","nodejs apis","Bachelor","Node.js Developer",82.4
+615,"react,nextjs","modern web","Bachelor","React Developer",87.7
+616,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.8
+617,"kotlin,android","android development","Bachelor","Android Developer",84.5
+618,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",86.4
+619,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",91.4
+620,"kotlin,android","android development","Bachelor","Android Developer",84.6
+621,"node,express","nodejs apis","Bachelor","Node.js Developer",85.7
+622,"swift,ios","ios development","Bachelor","iOS Developer",86.0
+623,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",80.6
+624,"php,laravel","web development","Bachelor","PHP Developer",76.9
+625,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",88.8
+626,"python,pandas,sql","data science","Master","Data Scientist",85.1
+627,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.7
+628,"php,laravel","web development","Bachelor","PHP Developer",75.9
+629,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",92.0
+630,"kotlin,android","android development","Bachelor","Android Developer",85.4
+631,"php,laravel","web development","Bachelor","PHP Developer",77.5
+632,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.1
+633,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.4
+634,"rust","systems programming","Bachelor","Rust Developer",82.2
+635,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",81.7
+636,"python,pandas,sql","data science","Master","Data Scientist",83.4
+637,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.2
+638,"rust","systems programming","Bachelor","Rust Developer",84.3
+639,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",79.5
+640,"kotlin,android","android development","Bachelor","Android Developer",83.4
+641,"react,nextjs","modern web","Bachelor","React Developer",84.1
+642,"python,pandas,sql","data science","Master","Data Scientist",84.2
+643,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",84.2
+644,"rust","systems programming","Bachelor","Rust Developer",80.8
+645,"java,spring,sql","web development","Bachelor","Software Engineer",85.1
+646,"react,nextjs","modern web","Bachelor","React Developer",87.8
+647,"react,nextjs","modern web","Bachelor","React Developer",87.5
+648,"swift,ios","ios development","Bachelor","iOS Developer",83.8
+649,"kotlin,android","android development","Bachelor","Android Developer",85.6
+650,"swift,ios","ios development","Bachelor","iOS Developer",87.5
+651,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",91.1
+652,"sql,excel,python","data analysis","Bachelor","Data Analyst",81.0
+653,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.6
+654,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",84.2
+655,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",80.6
+656,"flutter,dart","cross platform","Bachelor","Flutter Developer",85.9
+657,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.3
+658,"sql,excel,python","data analysis","Bachelor","Data Analyst",78.4
+659,"rust","systems programming","Bachelor","Rust Developer",82.4
+660,"python,pandas,sql","data science","Master","Data Scientist",82.6
+661,"react,nextjs","modern web","Bachelor","React Developer",89.0
+662,"java,spring,sql","web development","Bachelor","Software Engineer",87.3
+663,"node,express","nodejs apis","Bachelor","Node.js Developer",85.0
+664,"go,golang","high performance","Bachelor","Golang Developer",86.3
+665,"php,laravel","web development","Bachelor","PHP Developer",78.5
+666,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.5
+667,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.9
+668,"swift,ios","ios development","Bachelor","iOS Developer",86.6
+669,"sql,excel,python","data analysis","Bachelor","Data Analyst",78.6
+670,"rust","systems programming","Bachelor","Rust Developer",79.9
+671,"node,express","nodejs apis","Bachelor","Node.js Developer",84.4
+672,"kotlin,android","android development","Bachelor","Android Developer",85.6
+673,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.7
+674,"go,golang","high performance","Bachelor","Golang Developer",85.5
+675,"rust","systems programming","Bachelor","Rust Developer",83.1
+676,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",80.4
+677,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",81.0
+678,"solidity,ethereum","blockchain","Master","Blockchain Developer",79.6
+679,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.7
+680,"python,pandas,sql","data science","Master","Data Scientist",82.2
+681,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.7
+682,"go,golang","high performance","Bachelor","Golang Developer",87.7
+683,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.6
+684,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",84.9
+685,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",83.7
+686,"swift,ios","ios development","Bachelor","iOS Developer",84.1
+687,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",89.1
+688,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.7
+689,"node,express","nodejs apis","Bachelor","Node.js Developer",84.7
+690,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",81.3
+691,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",81.0
+692,"sql,excel,python","data analysis","Bachelor","Data Analyst",76.8
+693,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",84.9
+694,"php,laravel","web development","Bachelor","PHP Developer",76.9
+695,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",80.4
+696,"sql,excel,python","data analysis","Bachelor","Data Analyst",78.2
+697,"kotlin,android","android development","Bachelor","Android Developer",85.9
+698,"node,express","nodejs apis","Bachelor","Node.js Developer",86.2
+699,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",89.9
+700,"java,spring,sql","web development","Bachelor","Software Engineer",83.3
+701,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",83.1
+702,"kotlin,android","android development","Bachelor","Android Developer",85.6
+703,"rust","systems programming","Bachelor","Rust Developer",81.3
+704,"java,spring,sql","web development","Bachelor","Software Engineer",86.8
+705,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.1
+706,"python,pandas,sql","data science","Master","Data Scientist",81.7
+707,"php,laravel","web development","Bachelor","PHP Developer",77.3
+708,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.6
+709,"java,spring,sql","web development","Bachelor","Software Engineer",86.4
+710,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",81.5
+711,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",88.9
+712,"kotlin,android","android development","Bachelor","Android Developer",82.9
+713,"kotlin,android","android development","Bachelor","Android Developer",87.0
+714,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.6
+715,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.4
+716,"java,spring,sql","web development","Bachelor","Software Engineer",85.8
+717,"java,spring,sql","web development","Bachelor","Software Engineer",85.1
+718,"java,spring,sql","web development","Bachelor","Software Engineer",85.8
+719,"java,spring,sql","web development","Bachelor","Software Engineer",86.6
+720,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.1
+721,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",78.7
+722,"node,express","nodejs apis","Bachelor","Node.js Developer",85.7
+723,"react,nextjs","modern web","Bachelor","React Developer",88.7
+724,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",81.8
+725,"php,laravel","web development","Bachelor","PHP Developer",76.6
+726,"rust","systems programming","Bachelor","Rust Developer",82.4
+727,"php,laravel","web development","Bachelor","PHP Developer",77.1
+728,"java,spring,sql","web development","Bachelor","Software Engineer",83.9
+729,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.3
+730,"rust","systems programming","Bachelor","Rust Developer",82.7
+731,"go,golang","high performance","Bachelor","Golang Developer",83.7
+732,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",84.7
+733,"java,spring,sql","web development","Bachelor","Software Engineer",85.5
+734,"swift,ios","ios development","Bachelor","iOS Developer",88.4
+735,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",89.1
+736,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.5
+737,"java,spring,sql","web development","Bachelor","Software Engineer",85.6
+738,"rust","systems programming","Bachelor","Rust Developer",83.1
+739,"react,nextjs","modern web","Bachelor","React Developer",85.8
+740,"rust","systems programming","Bachelor","Rust Developer",83.6
+741,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.2
+742,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.5
+743,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",89.1
+744,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.0
+745,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",82.4
+746,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",82.8
+747,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",80.9
+748,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.3
+749,"python,pandas,sql","data science","Master","Data Scientist",82.0
+750,"react,nextjs","modern web","Bachelor","React Developer",85.5
+751,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.9
+752,"sql,excel,python","data analysis","Bachelor","Data Analyst",76.7
+753,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",80.4
+754,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.1
+755,"node,express","nodejs apis","Bachelor","Node.js Developer",85.1
+756,"react,nextjs","modern web","Bachelor","React Developer",85.3
+757,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.4
+758,"swift,ios","ios development","Bachelor","iOS Developer",87.3
+759,"go,golang","high performance","Bachelor","Golang Developer",87.2
+760,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",91.6
+761,"rust","systems programming","Bachelor","Rust Developer",83.0
+762,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",86.5
+763,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",83.8
+764,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",91.9
+765,"node,express","nodejs apis","Bachelor","Node.js Developer",82.9
+766,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.9
+767,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",84.7
+768,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.8
+769,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",89.4
+770,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",83.2
+771,"node,express","nodejs apis","Bachelor","Node.js Developer",85.2
+772,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",86.7
+773,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",92.4
+774,"sql,excel,python","data analysis","Bachelor","Data Analyst",81.0
+775,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",85.0
+776,"solidity,ethereum","blockchain","Master","Blockchain Developer",83.0
+777,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",87.7
+778,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.0
+779,"kotlin,android","android development","Bachelor","Android Developer",83.3
+780,"sql,excel,python","data analysis","Bachelor","Data Analyst",79.3
+781,"python,pandas,sql","data science","Master","Data Scientist",84.7
+782,"sql,excel,python","data analysis","Bachelor","Data Analyst",76.5
+783,"node,express","nodejs apis","Bachelor","Node.js Developer",85.6
+784,"kotlin,android","android development","Bachelor","Android Developer",84.5
+785,"php,laravel","web development","Bachelor","PHP Developer",78.6
+786,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.8
+787,"node,express","nodejs apis","Bachelor","Node.js Developer",82.3
+788,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.7
+789,"go,golang","high performance","Bachelor","Golang Developer",84.2
+790,"swift,ios","ios development","Bachelor","iOS Developer",85.3
+791,"java,spring,sql","web development","Bachelor","Software Engineer",83.8
+792,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.1
+793,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",81.5
+794,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.9
+795,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.4
+796,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.9
+797,"node,express","nodejs apis","Bachelor","Node.js Developer",82.9
+798,"go,golang","high performance","Bachelor","Golang Developer",84.1
+799,"python,pandas,sql","data science","Master","Data Scientist",81.8
+800,"node,express","nodejs apis","Bachelor","Node.js Developer",85.3
+801,"swift,ios","ios development","Bachelor","iOS Developer",86.4
+802,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",91.6
+803,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",84.6
+804,"node,express","nodejs apis","Bachelor","Node.js Developer",82.5
+805,"node,express","nodejs apis","Bachelor","Node.js Developer",82.2
+806,"solidity,ethereum","blockchain","Master","Blockchain Developer",80.3
+807,"php,laravel","web development","Bachelor","PHP Developer",77.0
+808,"swift,ios","ios development","Bachelor","iOS Developer",84.7
+809,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.0
+810,"go,golang","high performance","Bachelor","Golang Developer",88.1
+811,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.1
+812,"java,spring,sql","web development","Bachelor","Software Engineer",87.1
+813,"java,spring,sql","web development","Bachelor","Software Engineer",83.2
+814,"python,pandas,sql","data science","Master","Data Scientist",86.2
+815,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",87.2
+816,"java,spring,sql","web development","Bachelor","Software Engineer",87.9
+817,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.5
+818,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.7
+819,"kotlin,android","android development","Bachelor","Android Developer",86.5
+820,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",92.3
+821,"java,spring,sql","web development","Bachelor","Software Engineer",85.2
+822,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",88.7
+823,"python,pandas,sql","data science","Master","Data Scientist",81.8
+824,"flutter,dart","cross platform","Bachelor","Flutter Developer",81.9
+825,"java,spring,sql","web development","Bachelor","Software Engineer",86.9
+826,"python,pandas,sql","data science","Master","Data Scientist",82.8
+827,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",83.6
+828,"react,nextjs","modern web","Bachelor","React Developer",86.6
+829,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.3
+830,"go,golang","high performance","Bachelor","Golang Developer",85.8
+831,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.1
+832,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.1
+833,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",84.4
+834,"node,express","nodejs apis","Bachelor","Node.js Developer",83.4
+835,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",90.4
+836,"react,nextjs","modern web","Bachelor","React Developer",87.9
+837,"php,laravel","web development","Bachelor","PHP Developer",77.0
+838,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.1
+839,"react,nextjs","modern web","Bachelor","React Developer",89.0
+840,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.0
+841,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.7
+842,"python,pandas,sql","data science","Master","Data Scientist",84.5
+843,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.4
+844,"react,nextjs","modern web","Bachelor","React Developer",84.6
+845,"react,nextjs","modern web","Bachelor","React Developer",85.5
+846,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",85.1
+847,"kotlin,android","android development","Bachelor","Android Developer",84.9
+848,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",83.2
+849,"python,pandas,sql","data science","Master","Data Scientist",85.8
+850,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.1
+851,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.4
+852,"php,laravel","web development","Bachelor","PHP Developer",78.1
+853,"solidity,ethereum","blockchain","Master","Blockchain Developer",82.4
+854,"rust","systems programming","Bachelor","Rust Developer",83.7
+855,"php,laravel","web development","Bachelor","PHP Developer",76.1
+856,"node,express","nodejs apis","Bachelor","Node.js Developer",84.6
+857,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.5
+858,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",85.3
+859,"go,golang","high performance","Bachelor","Golang Developer",86.3
+860,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.1
+861,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.6
+862,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.5
+863,"go,golang","high performance","Bachelor","Golang Developer",87.0
+864,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",88.2
+865,"java,spring,sql","web development","Bachelor","Software Engineer",85.5
+866,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",83.2
+867,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.0
+868,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.5
+869,"kotlin,android","android development","Bachelor","Android Developer",85.8
+870,"sql,excel,python","data analysis","Bachelor","Data Analyst",77.9
+871,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.2
+872,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.1
+873,"kotlin,android","android development","Bachelor","Android Developer",83.3
+874,"flutter,dart","cross platform","Bachelor","Flutter Developer",83.8
+875,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",84.1
+876,"go,golang","high performance","Bachelor","Golang Developer",86.5
+877,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",87.7
+878,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",87.0
+879,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.0
+880,"php,laravel","web development","Bachelor","PHP Developer",77.3
+881,"php,laravel","web development","Bachelor","PHP Developer",79.3
+882,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",81.1
+883,"node,express","nodejs apis","Bachelor","Node.js Developer",84.2
+884,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",81.3
+885,"python,pandas,sql","data science","Master","Data Scientist",86.2
+886,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",88.6
+887,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.7
+888,"java,spring,sql","web development","Bachelor","Software Engineer",88.0
+889,"python,pandas,sql","data science","Master","Data Scientist",85.5
+890,"node,express","nodejs apis","Bachelor","Node.js Developer",83.8
+891,"php,laravel","web development","Bachelor","PHP Developer",76.4
+892,"python,pandas,sql","data science","Master","Data Scientist",81.9
+893,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",84.8
+894,"swift,ios","ios development","Bachelor","iOS Developer",85.4
+895,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.5
+896,"react,nextjs","modern web","Bachelor","React Developer",87.8
+897,"swift,ios","ios development","Bachelor","iOS Developer",87.9
+898,"go,golang","high performance","Bachelor","Golang Developer",88.4
+899,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",85.1
+900,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.9
+901,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",88.1
+902,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.2
+903,"php,laravel","web development","Bachelor","PHP Developer",77.4
+904,"swift,ios","ios development","Bachelor","iOS Developer",88.0
+905,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.9
+906,"java,spring,sql","web development","Bachelor","Software Engineer",87.0
+907,"swift,ios","ios development","Bachelor","iOS Developer",88.0
+908,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",83.4
+909,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",83.7
+910,"solidity,ethereum","blockchain","Master","Blockchain Developer",78.2
+911,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",91.3
+912,"flutter,dart","cross platform","Bachelor","Flutter Developer",85.4
+913,"php,laravel","web development","Bachelor","PHP Developer",77.5
+914,"react,nextjs","modern web","Bachelor","React Developer",87.2
+915,"node,express","nodejs apis","Bachelor","Node.js Developer",83.4
+916,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",86.0
+917,"go,golang","high performance","Bachelor","Golang Developer",86.7
+918,"swift,ios","ios development","Bachelor","iOS Developer",88.3
+919,"python,pandas,sql","data science","Master","Data Scientist",83.3
+920,"go,golang","high performance","Bachelor","Golang Developer",84.9
+921,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.6
+922,"rust","systems programming","Bachelor","Rust Developer",82.9
+923,"node,express","nodejs apis","Bachelor","Node.js Developer",83.1
+924,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",90.3
+925,"solidity,ethereum","blockchain","Master","Blockchain Developer",79.7
+926,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.7
+927,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.2
+928,"sql,excel,python","data analysis","Bachelor","Data Analyst",81.2
+929,"sql,excel,python","data analysis","Bachelor","Data Analyst",78.7
+930,"node,express","nodejs apis","Bachelor","Node.js Developer",84.6
+931,"go,golang","high performance","Bachelor","Golang Developer",87.9
+932,"node,express","nodejs apis","Bachelor","Node.js Developer",83.7
+933,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",81.6
+934,"react,nextjs","modern web","Bachelor","React Developer",86.0
+935,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",82.0
+936,"react,nextjs","modern web","Bachelor","React Developer",87.1
+937,"node,express","nodejs apis","Bachelor","Node.js Developer",85.9
+938,"kotlin,android","android development","Bachelor","Android Developer",86.6
+939,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.3
+940,"php,laravel","web development","Bachelor","PHP Developer",76.0
+941,"sql,excel,python","data analysis","Bachelor","Data Analyst",76.6
+942,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",89.9
+943,"java,spring,sql","web development","Bachelor","Software Engineer",85.1
+944,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",82.1
+945,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",83.6
+946,"rust","systems programming","Bachelor","Rust Developer",83.3
+947,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.8
+948,"java,spring,sql","web development","Bachelor","Software Engineer",87.6
+949,"java,spring,sql","web development","Bachelor","Software Engineer",85.4
+950,"java,spring,sql","web development","Bachelor","Software Engineer",83.1
+951,"rust","systems programming","Bachelor","Rust Developer",83.1
+952,"swift,ios","ios development","Bachelor","iOS Developer",87.3
+953,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",86.7
+954,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",85.5
+955,"swift,ios","ios development","Bachelor","iOS Developer",83.9
+956,"react,nextjs","modern web","Bachelor","React Developer",84.4
+957,"java,spring,sql","web development","Bachelor","Software Engineer",86.4
+958,"react,nextjs","modern web","Bachelor","React Developer",84.8
+959,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.7
+960,"go,golang","high performance","Bachelor","Golang Developer",87.2
+961,"swift,ios","ios development","Bachelor","iOS Developer",86.0
+962,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",82.4
+963,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",87.4
+964,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.4
+965,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",89.7
+966,"rust","systems programming","Bachelor","Rust Developer",80.4
+967,"kotlin,android","android development","Bachelor","Android Developer",86.9
+968,"sql,excel,python","data analysis","Bachelor","Data Analyst",80.5
+969,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.2
+970,"go,golang","high performance","Bachelor","Golang Developer",86.1
+971,"swift,ios","ios development","Bachelor","iOS Developer",87.0
+972,"python,pandas,sql","data science","Master","Data Scientist",84.5
+973,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",90.5
+974,"php,laravel","web development","Bachelor","PHP Developer",78.5
+975,"php,laravel","web development","Bachelor","PHP Developer",77.1
+976,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",88.0
+977,"go,golang","high performance","Bachelor","Golang Developer",87.7
+978,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",89.8
+979,"react,nextjs","modern web","Bachelor","React Developer",88.3
+980,"swift,ios","ios development","Bachelor","iOS Developer",86.3
+981,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.6
+982,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",87.6
+983,"aws,azure,terraform","cloud infrastructure","Master","Cloud Architect",87.7
+984,"python,tensorflow,pytorch","machine learning","Master","AI/ML Engineer",85.4
+985,"python,pandas,sql","data science","Master","Data Scientist",82.2
+986,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.6
+987,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",85.8
+988,"swift,ios","ios development","Bachelor","iOS Developer",86.5
+989,"php,laravel","web development","Bachelor","PHP Developer",76.0
+990,"sql,excel,python","data analysis","Bachelor","Data Analyst",81.4
+991,"python,pandas,sql","data science","Master","Data Scientist",85.5
+992,"php,laravel","web development","Bachelor","PHP Developer",75.6
+993,"java,spring boot,kafka","enterprise java","Bachelor","Backend Developer",86.5
+994,"docker,kubernetes,aws","devops ci/cd","Bachelor","DevOps Engineer",86.6
+995,"angular,typescript","enterprise frontend","Bachelor","Angular Developer",81.1
+996,"flutter,dart","cross platform","Bachelor","Flutter Developer",84.9
+997,"c#,asp.net","enterprise .net","Bachelor",".NET Developer",81.7
+998,"javascript,react,html","ui/ux design","Bachelor","Frontend Developer",81.7
+999,"java,js,react,sql","fullstack web","Bachelor","Full Stack Developer",92.4
+1000,"java,spring,sql","web development","Bachelor","Software Engineer",84.9
